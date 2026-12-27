@@ -1,0 +1,877 @@
+{
+  "year": 2027,
+  "weeks": [
+    {
+      "week": 1,
+      "date": "2027-01-03",
+      "events": [
+        {
+          "number": 1,
+          "title": "Baptism",
+          "reference": "Matthew 3:13-17, Mark 1:9-11, Luke 3:21-22, John 1:29-34"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 1–3",
+        "companion": "James 1–2"
+      }
+    },
+    {
+      "week": 2,
+      "date": "2027-01-10",
+      "events": [
+        {
+          "number": 2,
+          "title": "Temptation",
+          "reference": "Matthew 4:1-11, Mark 1:12-13, Luke 4:1-13"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 4–6",
+        "companion": "James 3–4"
+      }
+    },
+    {
+      "week": 3,
+      "date": "2027-01-17",
+      "events": [
+        {
+          "number": 3,
+          "title": "First Miracle: Turning Water to Wine",
+          "reference": "John 2"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 7–9",
+        "companion": "James 5, Jude 1"
+      }
+    },
+    {
+      "week": 4,
+      "date": "2027-01-24",
+      "events": [
+        {
+          "number": 4,
+          "title": "First Cleansing of the Temple",
+          "reference": "John 2"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 10–12",
+        "companion": "Hebrews 1–2"
+      }
+    },
+    {
+      "week": 5,
+      "date": "2027-01-31",
+      "events": [
+        {
+          "number": 5,
+          "title": "Jesus and Nicodemus",
+          "reference": "John 3"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 13–15",
+        "companion": "Hebrews 3–4"
+      }
+    },
+    {
+      "week": 6,
+      "date": "2027-02-07",
+      "events": [
+        {
+          "number": 6,
+          "title": "Jesus and the Woman at the Well",
+          "reference": "John 4"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 16–18",
+        "companion": "Hebrews 5–6"
+      }
+    },
+    {
+      "week": 7,
+      "date": "2027-02-14",
+      "events": [
+        {
+          "number": 7,
+          "title": "Early Encounters with the Disciples",
+          "reference": "Luke 5:1-11, Luke 5:27-38, Luke 6:12-19"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 19–21",
+        "companion": "Hebrews 7–8"
+      }
+    },
+    {
+      "week": 8,
+      "date": "2027-02-21",
+      "events": [
+        {
+          "number": 8,
+          "title": "Preaching and Rejection at Nazareth",
+          "reference": "Luke 4:14-30"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 22–24",
+        "companion": "Hebrews 9–10"
+      }
+    },
+    {
+      "week": 9,
+      "date": "2027-02-28",
+      "events": [
+        {
+          "number": 9,
+          "title": "Healing of the Leper",
+          "reference": "Luke 5:12-16"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 25–26",
+        "companion": "Hebrews 11–12"
+      }
+    },
+    {
+      "week": 10,
+      "date": "2027-03-07",
+      "events": [
+        {
+          "number": 10,
+          "title": "Healing of the Paralytic",
+          "reference": "Luke 5:17-26"
+        }
+      ],
+      "reading": {
+        "family": "Matthew",
+        "main": "Matthew 27–28",
+        "companion": "Hebrews 13"
+      }
+    },
+    {
+      "week": 11,
+      "date": "2027-03-14",
+      "events": [
+        {
+          "number": 11,
+          "title": "Jesus Is Lord of the Sabbath, Disciples Picking Grain and Healing on Sabbath",
+          "reference": "Luke 6:1-11"
+        }
+      ],
+      "reading": {
+        "family": "Mark",
+        "main": "Mark 1–4",
+        "companion": "1 Peter 1–2"
+      }
+    },
+    {
+      "week": 12,
+      "date": "2027-03-21",
+      "events": [
+        {
+          "number": 12,
+          "title": "Centurion’s Servant Healed",
+          "reference": "Luke 7:1-10"
+        }
+      ],
+      "reading": {
+        "family": "Mark",
+        "main": "Mark 5–7",
+        "companion": "1 Peter 3–4"
+      }
+    },
+    {
+      "week": 13,
+      "date": "2027-03-28",
+      "events": [
+        {
+          "number": 13,
+          "title": "Raising of the Widow’s Son",
+          "reference": "Luke 7:11-17"
+        }
+      ],
+      "reading": {
+        "family": "Mark",
+        "main": "Mark 8–10",
+        "companion": "1 Peter 5, 2 Peter 1"
+      }
+    },
+    {
+      "week": 14,
+      "date": "2027-04-04",
+      "events": [
+        {
+          "number": 14,
+          "title": "Simon, do you see this woman and the two debtors forgiven",
+          "reference": "Luke 7:36-50"
+        }
+      ],
+      "reading": {
+        "family": "Mark",
+        "main": "Mark 11–13",
+        "companion": "2 Peter 2"
+      }
+    },
+    {
+      "week": 15,
+      "date": "2027-04-11",
+      "events": [
+        {
+          "number": 15,
+          "title": "Warning to Cities and Come to Me all Who are heavy laden",
+          "reference": "Matthew 11:20-30"
+        }
+      ],
+      "reading": {
+        "family": "Mark",
+        "main": "Mark 14–16",
+        "companion": "2 Peter 3"
+      }
+    },
+    {
+      "week": 16,
+      "date": "2027-04-18",
+      "events": [
+        {
+          "number": 16,
+          "title": "Calming of the Sea",
+          "reference": "Luke 8:22-25"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 1–2",
+        "companion": "Romans 1–4"
+      }
+    },
+    {
+      "week": 17,
+      "date": "2027-04-25",
+      "events": [
+        {
+          "number": 17,
+          "title": "Demoniac Healed",
+          "reference": "Luke 8:26-39"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 3–4",
+        "companion": "Romans 5–8"
+      }
+    },
+    {
+      "week": 18,
+      "date": "2027-05-02",
+      "events": [
+        {
+          "number": 18,
+          "title": "Healing of Woman with Issue of Blood and Jairus’ Daughter Raised",
+          "reference": "Luke 8:40-56"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 5–6",
+        "companion": "Romans 9–12"
+      }
+    },
+    {
+      "week": 19,
+      "date": "2027-05-09",
+      "events": [
+        {
+          "number": 19,
+          "title": "Sending of the 12 and Sending of the 70",
+          "reference": "Luke 9:1-11 and Luke 10:1-24"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 7–8",
+        "companion": "Romans 13–16"
+      }
+    },
+    {
+      "week": 20,
+      "date": "2027-05-16",
+      "events": [
+        {
+          "number": 20,
+          "title": "Feeding of 5000",
+          "reference": "Matthew 14:13-21, Luke 9:12-17"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 9–10",
+        "companion": "1 Corinthians 1–4"
+      }
+    },
+    {
+      "week": 21,
+      "date": "2027-05-23",
+      "events": [
+        {
+          "number": 21,
+          "title": "Walking on the Water",
+          "reference": "Matthew 14:22-36"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 11–12",
+        "companion": "1 Corinthians 5–8"
+      }
+    },
+    {
+      "week": 22,
+      "date": "2027-05-30",
+      "events": [
+        {
+          "number": 22,
+          "title": "Syrophoenician woman’s daughter",
+          "reference": "Matthew 15:21-31"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 13–14",
+        "companion": "1 Corinthians 9–12"
+      }
+    },
+    {
+      "week": 23,
+      "date": "2027-06-06",
+      "events": [
+        {
+          "number": 23,
+          "title": "Sign of Jonah, Feeding of 4000, Leaven of the Pharisees",
+          "reference": "Matthew 15:32-39"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 15–16",
+        "companion": "1 Corinthians 13–16"
+      }
+    },
+    {
+      "week": 24,
+      "date": "2027-06-13",
+      "events": [
+        {
+          "number": 24,
+          "title": "Caesarea Philippi and Peter’s Declaration and Christ’s Predictive Death",
+          "reference": "Luke 9:18-27"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 17–18",
+        "companion": "2 Corinthians 1–3"
+      }
+    },
+    {
+      "week": 25,
+      "date": "2027-06-20",
+      "events": [
+        {
+          "number": 25,
+          "title": "Transfiguration",
+          "reference": "Matthew 17:1-13, Luke 9:28-36"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 19–20",
+        "companion": "2 Corinthians 4–6"
+      }
+    },
+    {
+      "week": 26,
+      "date": "2027-06-27",
+      "events": [
+        {
+          "number": 26,
+          "title": "Demoniac Healed “Your disciples could not do it”",
+          "reference": "Matthew 17:14-23"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 21–22",
+        "companion": "2 Corinthians 7–9"
+      }
+    },
+    {
+      "week": 27,
+      "date": "2027-07-04",
+      "events": [
+        {
+          "number": 27,
+          "title": "Feast of Tabernacles and “I am the Light of the world”",
+          "reference": "John 7-8"
+        },
+        {
+          "number": 28,
+          "title": "Healing of the Man Born Blind",
+          "reference": "John 9"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Luke 23–24",
+        "companion": "2 Corinthians 10–12"
+      }
+    },
+    {
+      "week": 28,
+      "date": "2027-07-11",
+      "events": [
+        {
+          "number": 29,
+          "title": "Disciples debate greatness",
+          "reference": "Luke 9:47-56"
+        },
+        {
+          "number": 30,
+          "title": "Mary and Martha, “She has chosen the better things”",
+          "reference": "Luke 10:38-42"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 1–2",
+        "companion": "2 Corinthians 13, Galatians 1–2"
+      }
+    },
+    {
+      "week": 29,
+      "date": "2027-07-18",
+      "events": [
+        {
+          "number": 31,
+          "title": "Woman Healed on the Sabbath Day",
+          "reference": "Luke 13:10-17"
+        },
+        {
+          "number": 32,
+          "title": "Healing on Sabbath of the Man with Dropsy",
+          "reference": "Luke 14:1-6"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 3–4",
+        "companion": "Galatians 3–5"
+      }
+    },
+    {
+      "week": 30,
+      "date": "2027-07-25",
+      "events": [
+        {
+          "number": 33,
+          "title": "Raising of Lazarus",
+          "reference": "John 11"
+        },
+        {
+          "number": 34,
+          "title": "Ten Lepers",
+          "reference": "Luke 17:11-20"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 5–6",
+        "companion": "Galatians 6, Ephesians 1–2"
+      }
+    },
+    {
+      "week": 31,
+      "date": "2027-08-01",
+      "events": [
+        {
+          "number": 35,
+          "title": "Disciples Rebuked – “Let the Children Come to Me”",
+          "reference": "Luke 18:15-17"
+        },
+        {
+          "number": 36,
+          "title": "The Rich Young Ruler",
+          "reference": "Luke 18:18-34"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 7–8",
+        "companion": "Ephesians 3–5"
+      }
+    },
+    {
+      "week": 32,
+      "date": "2027-08-08",
+      "events": [
+        {
+          "number": 37,
+          "title": "Blind men healed near Jericho",
+          "reference": "Matthew 20:29-34, Mark 10:46-52, Luke 18:35-43"
+        },
+        {
+          "number": 38,
+          "title": "Zacchaeus",
+          "reference": "Luke 19:1-10"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 9–10",
+        "companion": "Ephesians 6, Philippians 1–2"
+      }
+    },
+    {
+      "week": 33,
+      "date": "2027-08-15",
+      "events": [
+        {
+          "number": 39,
+          "title": "Mary’s Anointing of Jesus at the home of Simon the Leper",
+          "reference": "John 12:1-12, Matthew 26:6-13"
+        },
+        {
+          "number": 40,
+          "title": "Weeping over Jerusalem and the Triumphal Entry",
+          "reference": "Luke 19:35-44"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 11–12",
+        "companion": "Philippians 3–4, Colossians 1"
+      }
+    },
+    {
+      "week": 34,
+      "date": "2027-08-22",
+      "events": [
+        {
+          "number": 41,
+          "title": "Second Temple Cleansing and the Praise of the Children",
+          "reference": "Matthew 21:12-17, Luke 19:45-48"
+        },
+        {
+          "number": 42,
+          "title": "Jesus' Authority Questioned",
+          "reference": "Luke 20:1-47"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 13–14",
+        "companion": "Colossians 2–4"
+      }
+    },
+    {
+      "week": 35,
+      "date": "2027-08-29",
+      "events": [
+        {
+          "number": 43,
+          "title": "The Widow’s Mite",
+          "reference": "Luke 21:1-9"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 15–16",
+        "companion": "1 Thessalonians 1–3"
+      }
+    },
+    {
+      "week": 36,
+      "date": "2027-09-05",
+      "events": [
+        {
+          "number": 44,
+          "title": "Jesus and His Challenge to the Religious Leaders: Woe to Scribes and Pharisees",
+          "reference": "Matthew 23"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 17–18",
+        "companion": "1 Thessalonians 4–5, 2 Thessalonians 1"
+      }
+    },
+    {
+      "week": 37,
+      "date": "2027-09-12",
+      "events": [
+        {
+          "number": 45,
+          "title": "Olivet Discourse and Associated Parables",
+          "reference": "Matthew 24, Luke 21:10-38, various"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 19–20",
+        "companion": "2 Thessalonians 2–3, 1 Timothy 1"
+      }
+    },
+    {
+      "week": 38,
+      "date": "2027-09-19",
+      "events": [
+        {
+          "number": 46,
+          "title": "Upper Room and Washing the Disciples’ Feet",
+          "reference": "John 13:1-20"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 21–22",
+        "companion": "1 Timothy 2–4"
+      }
+    },
+    {
+      "week": 39,
+      "date": "2027-09-26",
+      "events": [
+        {
+          "number": 47,
+          "title": "Upper Room and Last Supper",
+          "reference": "Luke 22:14-23"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 23–24",
+        "companion": "1 Timothy 5–6, 2 Timothy 1"
+      }
+    },
+    {
+      "week": 40,
+      "date": "2027-10-03",
+      "events": [
+        {
+          "number": 48,
+          "title": "Upper Room Discourse and High Priestly Prayer",
+          "reference": "John 14-17"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 25–26",
+        "companion": "2 Timothy 2–4"
+      }
+    },
+    {
+      "week": 41,
+      "date": "2027-10-10",
+      "events": [
+        {
+          "number": 49,
+          "title": "Gethsemane",
+          "reference": "Luke 22:40-46"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 27",
+        "companion": "Titus 1–3"
+      }
+    },
+    {
+      "week": 42,
+      "date": "2027-10-17",
+      "events": [
+        {
+          "number": 50,
+          "title": "Betrayal and Arrest",
+          "reference": "Luke 22:52-54"
+        }
+      ],
+      "reading": {
+        "family": "Luke–Acts",
+        "main": "Acts 28",
+        "companion": "Philemon 1"
+      }
+    },
+    {
+      "week": 43,
+      "date": "2027-10-24",
+      "events": [
+        {
+          "number": 51,
+          "title": "Peter’s Denial",
+          "reference": "Luke 22:55-62"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 1–3",
+        "companion": "1 John 1–3"
+      }
+    },
+    {
+      "week": 44,
+      "date": "2027-10-31",
+      "events": [
+        {
+          "number": 52,
+          "title": "Jewish Trials",
+          "reference": "Luke 22:55-71"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 4–5",
+        "companion": "1 John 4–5, 2 John"
+      }
+    },
+    {
+      "week": 45,
+      "date": "2027-11-07",
+      "events": [
+        {
+          "number": 53,
+          "title": "Before Pilate, Herod and Scourging",
+          "reference": "Luke 23:1-25"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 6–7",
+        "companion": "3 John, Revelation 1–2"
+      }
+    },
+    {
+      "week": 46,
+      "date": "2027-11-14",
+      "events": [
+        {
+          "number": 54,
+          "title": "Crucifixion, Words from the Cross, a mother and two thieves",
+          "reference": "Matthew 27:32-56, Mark 15:21-41, Luke 23:26-49, John 19:16-37"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 8–9",
+        "companion": "Revelation 3–5"
+      }
+    },
+    {
+      "week": 47,
+      "date": "2027-11-21",
+      "events": [
+        {
+          "number": 55,
+          "title": "Death, Burial and Resurrection",
+          "reference": "Luke 23:50-56;24:1-12"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 10–11",
+        "companion": "Revelation 6–8"
+      }
+    },
+    {
+      "week": 48,
+      "date": "2027-11-28",
+      "events": [
+        {
+          "number": 56,
+          "title": "Post Resurrection Appearance on Emmaus",
+          "reference": "Luke 24:13-35"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 12–13",
+        "companion": "Revelation 9–11"
+      }
+    },
+    {
+      "week": 49,
+      "date": "2027-12-05",
+      "events": [
+        {
+          "number": 57,
+          "title": "Post Resurrection Appearance to Disciples and Thomas",
+          "reference": "Luke 24:36-49, John 20:19-29"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 14–15",
+        "companion": "Revelation 12–14"
+      }
+    },
+    {
+      "week": 50,
+      "date": "2027-12-12",
+      "events": [
+        {
+          "number": 58,
+          "title": "Post Resurrection Appearance – “Simon, do you love me?”",
+          "reference": "John 21"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 16–17",
+        "companion": "Revelation 15–17"
+      }
+    },
+    {
+      "week": 51,
+      "date": "2027-12-19",
+      "events": [
+        {
+          "number": 59,
+          "title": "The Great Commission",
+          "reference": "Matthew 28"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 18–19",
+        "companion": "Revelation 18–20"
+      }
+    },
+    {
+      "week": 52,
+      "date": "2027-12-26",
+      "events": [
+        {
+          "number": 60,
+          "title": "The Ascension",
+          "reference": "Luke 24:50-53, Acts 1:1-11"
+        }
+      ],
+      "reading": {
+        "family": "John",
+        "main": "John 20–21",
+        "companion": "Revelation 21–22"
+      }
+    }
+  ]
+}
